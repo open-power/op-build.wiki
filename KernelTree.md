@@ -1,7 +1,11 @@
-Kernel Tree
-===========
-
 The Petitboot kernel is currently based on the 4.2 series.
+
+Submitting a patch
+--------------
+If you require a patch added to the firmware, follow these steps:
+
+1. Submit your patch upstream. It doesn't need to be upstream, but it should be on it's way
+2. Send a pull request or a ```git format-patch``` formatted patch series to joel@jms.id.au
 
 Bug fixes
 ---------
@@ -17,9 +21,29 @@ The kernel tree hosted at https://github.com/open-power/linux contains the curre
 
 We take the commits in this tree between the upstream tag and the openpower tag and generate a series of patches that are imported into the op-build Buildroot overlay, and placed in [[op-build/openpower/linux|https://github.com/open-power/op-build/tree/master/openpower/linux]]. op-build then fetches the upstream tarball and applies these patches. This way we don't have to clone an entire tree when doing an op-build build.
 
-Submitting a patch
---------------
-If you require a patch added to the firmware, follow these steps:
+Patches in the tree
+-------------------------
+The following patches are remaining after rebasing on 4.2.
 
-1. Submit your patch upstream. It doesn't need to be upstream, but it should be on it's way
-2. Send a pull request or a ```git format-patch``` formatted patch series to joel@jms.id.au
+### Patches we carry
+```
+drm/ast: Default to 8bpp on big endian
+xhci: Use xhci_pci_remove for xhci device shutdown
+xhci: do not halt the secondary HCD
+aacraid: Update driver version
+aacraid: Use pci_enable_msix_range()
+aacraid: Reset irq affinity hints
+aacraid: IOCTL fix
+aacraid: Enable 64bit write to controller register
+aacraid: Tune response path if IsFastPath bit set
+aacraid: Change interrupt mode to MSI for Series 6
+aacraid: Add Power Management support
+aacraid: Fix for LD name and UID not exposed to OS
+Revert "powerpc: Reject binutils 2.24 when building little endian"
+```
+
+### Upstream in 4.3
+```
+powerpc/kexec: Reset HILE before kexec_sequence
+powerpc/kexec: Reset secondary cpu endianess before kexec
+```
