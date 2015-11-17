@@ -39,6 +39,7 @@ xhci: do not halt the secondary HCD (a v4.2.4 stable backport removed the need f
 ```
 
 ### Upstream in 4.4
+```
 aacraid: Update driver version
 aacraid: Use pci_enable_msix_range()
 aacraid: Reset irq affinity hints
@@ -48,6 +49,7 @@ aacraid: Tune response path if IsFastPath bit set
 aacraid: Change interrupt mode to MSI for Series 6
 aacraid: Add Power Management support
 aacraid: Fix for LD name and UID not exposed to OS
+```
 
 ### Dropped patches
 ```
