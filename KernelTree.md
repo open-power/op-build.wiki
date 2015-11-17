@@ -25,7 +25,6 @@ Patches in the tree
 -------------------------
 The following patches are remaining after rebasing on 4.2.
 
-### Patches we carry
 ```
 xhci: Use xhci_pci_remove for xhci device shutdown
 Revert "powerpc: Reject binutils 2.24 when building little endian"
@@ -35,6 +34,7 @@ Revert "powerpc: Reject binutils 2.24 when building little endian"
 ```
 powerpc/kexec: Reset HILE before kexec_sequence
 powerpc/kexec: Reset secondary cpu endianess before kexec
+fbcon: initialize blink interval before calling fb_set_par (backported to v4.2.4)
 xhci: do not halt the secondary HCD (a v4.2.4 stable backport removed the need for this patch)
 ```
 
@@ -49,10 +49,4 @@ aacraid: Tune response path if IsFastPath bit set
 aacraid: Change interrupt mode to MSI for Series 6
 aacraid: Add Power Management support
 aacraid: Fix for LD name and UID not exposed to OS
-```
-
-### Dropped patches
-```
-drm/ast: Default to 8bpp on big endian (we are now LE, and upstream don't want this as-is)
-
 ```
