@@ -27,9 +27,18 @@ The following patches are remaining after rebasing on 4.2.
 
 ### Patches we carry
 ```
-drm/ast: Default to 8bpp on big endian
 xhci: Use xhci_pci_remove for xhci device shutdown
-xhci: do not halt the secondary HCD
+Revert "powerpc: Reject binutils 2.24 when building little endian"
+```
+
+### Upstream in 4.3
+```
+powerpc/kexec: Reset HILE before kexec_sequence
+powerpc/kexec: Reset secondary cpu endianess before kexec
+xhci: do not halt the secondary HCD (a v4.2.4 stable backport removed the need for this patch)
+```
+
+### Upstream in 4.4
 aacraid: Update driver version
 aacraid: Use pci_enable_msix_range()
 aacraid: Reset irq affinity hints
@@ -39,11 +48,9 @@ aacraid: Tune response path if IsFastPath bit set
 aacraid: Change interrupt mode to MSI for Series 6
 aacraid: Add Power Management support
 aacraid: Fix for LD name and UID not exposed to OS
-Revert "powerpc: Reject binutils 2.24 when building little endian"
-```
 
-### Upstream in 4.3
+### Dropped patches
 ```
-powerpc/kexec: Reset HILE before kexec_sequence
-powerpc/kexec: Reset secondary cpu endianess before kexec
+drm/ast: Default to 8bpp on big endian (we are now LE, and upstream don't want this as-is)
+
 ```
