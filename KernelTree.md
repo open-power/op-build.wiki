@@ -25,30 +25,12 @@ We take the commits in this tree between the upstream tag and the openpower tag 
 
 Patches in the tree
 -------------------------
-The following patches are remaining after rebasing on 4.2.
 
 ```
+net/mlx4_core: Set UAR page size to 4KB regardless of system page size
+scsi: ignore errors from scsi_dh_add_device()
+drivers/drm/ast: Switch SCU to VGA output on POST
+xhci: do not halt the secondary HCD
+Revert "usb: xhci: stop everything on the first call to xhci_stop"
 xhci: Use xhci_pci_remove for xhci device shutdown
-Revert "powerpc: Reject binutils 2.24 when building little endian"
-```
-
-### Upstream in 4.3
-```
-powerpc/kexec: Reset HILE before kexec_sequence
-powerpc/kexec: Reset secondary cpu endianess before kexec
-fbcon: initialize blink interval before calling fb_set_par (backported to v4.2.4)
-xhci: do not halt the secondary HCD (a v4.2.4 stable backport removed the need for this patch)
-```
-
-### Upstream in 4.4
-```
-aacraid: Update driver version
-aacraid: Use pci_enable_msix_range()
-aacraid: Reset irq affinity hints
-aacraid: IOCTL fix
-aacraid: Enable 64bit write to controller register
-aacraid: Tune response path if IsFastPath bit set
-aacraid: Change interrupt mode to MSI for Series 6
-aacraid: Add Power Management support
-aacraid: Fix for LD name and UID not exposed to OS
 ```
