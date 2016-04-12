@@ -1,15 +1,17 @@
-The Petitboot kernel is currently based on the 4.2 series.
+The skiroot/Petitboot kernel is currently based on the 4.4 series.
 
 Submitting a patch
 --------------
 If you require a patch added to the firmware, follow these steps:
 
 1. Submit your patch upstream. It doesn't need to be upstream, but it should be on it's way
-2. Send a pull request or a ```git format-patch``` formatted patch series to joel@jms.id.au
+2. Send a pull request or a ```git format-patch``` formatted patch series to openpower-firmware@lists.ozlabs.org, and cc joel@jms.id.au.
 
 Bug fixes
 ---------
 Whenever a stable release is tagged in https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/, we will rebase our patches on top of that and create a new release.
+
+If you are submitting patches upstream that you want to be included, then ensure you cc stable as per the [rules](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/plain/Documentation/stable_kernel_rules.txt).
 
 Versioning
 ----------
