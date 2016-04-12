@@ -26,11 +26,12 @@ We take the commits in this tree between the upstream tag and the openpower tag 
 Patches in the tree
 -------------------------
 
-```
-net/mlx4_core: Set UAR page size to 4KB regardless of system page size
-scsi: ignore errors from scsi_dh_add_device()
-drivers/drm/ast: Switch SCU to VGA output on POST
-xhci: do not halt the secondary HCD
-Revert "usb: xhci: stop everything on the first call to xhci_stop"
-xhci: Use xhci_pci_remove for xhci device shutdown
-```
+* drivers/drm/ast: Switch SCU to VGA output on POST
+* xhci: do not halt the secondary HCD
+* Revert "usb: xhci: stop everything on the first call to xhci_stop"
+* xhci: Use xhci_pci_remove for xhci device shutdown
+
+Upstream:
+
+* net/mlx4_core: Set UAR page size to 4KB regardless of system page size
+* scsi: ignore errors from scsi_dh_add_device()
