@@ -26,12 +26,16 @@ We take the commits in this tree between the upstream tag and the openpower tag 
 Patches in the tree
 -------------------------
 
-* drivers/drm/ast: Switch SCU to VGA output on POST
-* xhci: do not halt the secondary HCD
-* Revert "usb: xhci: stop everything on the first call to xhci_stop"
-* xhci: Use xhci_pci_remove for xhci device shutdown
+ * drivers/drm/ast: Update VGA Ownership register value
+ * drivers/drm/ast: Switch SCU to VGA output on POST
+ * xhci: do not halt the secondary HCD
+ * xhci: Use xhci_pci_remove for xhci device shutdown
 
 Upstream:
 
-* net/mlx4_core: Set UAR page size to 4KB regardless of system page size
-* scsi: ignore errors from scsi_dh_add_device()
+ * tty/hvc: Use IRQF_SHARED for OPAL hvc consoles
+ * tty/hvc: Use opal irqchip interface if available
+ * powerpc/boot: Add OPAL console to epapr wrappers
+ * net/mlx5: Add pci shutdown callback
+ * net/mlx4_core: Set UAR page size to 4KB regardless of system page size
+ * scsi: ignore errors from scsi_dh_add_device()
