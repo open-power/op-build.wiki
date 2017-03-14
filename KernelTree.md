@@ -1,4 +1,4 @@
-The skiroot/Petitboot kernel is currently based on the 4.9 series.
+The skiroot/Petitboot kernel is currently based on the 4.10 series.
 
 Submitting a patch
 --------------
@@ -26,6 +26,19 @@ We take the commits in this tree between the upstream tag and the openpower tag 
 Patches in the tree
 -------------------------
 
- * drivers/drm/ast: Switch SCU to VGA output on POST
  * xhci: do not halt the secondary HCD
  * xhci: Use xhci_pci_remove for xhci device shutdown
+
+ * drm/ast: Call open_key before enable_mmio in POST code
+ * drm/ast: Fix test for VGA enabled
+ * drm/ast: POST code for the new AST2500
+ * drm/ast: Rename ast_init_dram_2300 to ast_post_chip_2300
+ * drm/ast: Factor mmc_test code in POST code
+ * drm/ast: Fixed vram size incorrect issue on POWER
+ * drm/ast: Base support for AST2500
+ * drm/ast: Fix calculation of MCLK
+ * drm/ast: Remove spurrious include
+ * drm/ast: const'ify mode setting tables
+ * drm/ast: Handle configuration without P2A bridge
+ * drm/ast: Fix AST2400 POST failure without BMC FW or VBIOS
+
