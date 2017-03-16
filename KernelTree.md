@@ -5,7 +5,7 @@ Submitting a patch
 If you require a patch added to the firmware, follow these steps:
 
 1. Submit your patch upstream. It doesn't need to be upstream, but it should be on it's way
-2. Send a pull request or a ```git format-patch``` formatted patch series to openpower-firmware@lists.ozlabs.org, and cc joel@jms.id.au. Be sure to use ```--suppress-cc=sob``` when generating the patches so we don't spam the community. The current tree is based on 4.4-stable.
+2. Send a pull request or a ```git format-patch``` formatted patch series to openpower-firmware@lists.ozlabs.org, and cc joel@jms.id.au. Be sure to use ```--suppress-cc=sob``` when generating the patches so we don't spam the community. The current tree is based on 4.10-stable.
 
 Bug fixes
 ---------
