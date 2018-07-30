@@ -1,4 +1,4 @@
-The skiroot/Petitboot kernel is currently based on the 4.15 series.
+The skiroot/Petitboot kernel is currently based on the 4.17 series.
 
 Submitting a patch
 --------------
@@ -26,4 +26,3 @@ We take the commits in this tree between the upstream tag and the openpower tag 
 Patches in the tree
 -------------------------
  * xhci: Reset controller on xhci shutdown
- * tg3: APE heartbeat changes
